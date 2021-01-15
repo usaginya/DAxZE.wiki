@@ -1,1 +1,1 @@
-Welcome to the DAxZE wiki!
+Welcome to the DA☆ZE wiki!
